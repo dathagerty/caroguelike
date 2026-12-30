@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <title>Caroguelike</title>
+    <meta name="description" content="Midnight, a snowy grocery store parking lot, an old front-wheel-drive Civic and a handbrake. Hit a light post and explain it to your parents." />
+    <meta property="og:title" content="Caroguelike" />
+    <meta property="og:description" content="Drift the snowy lot until dawn. Hit a light post and explain it to your parents." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#141a2c" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <canvas id="gl" aria-label="A Civic in a snowy parking lot at night"></canvas>
+    <div id="frost" aria-hidden="true"></div>
+    <div id="hud" hidden>
+      <div class="clock"><b id="clock">12:00</b><span id="left"></span><ul id="conds"></ul></div>
+      <div class="quota"><b id="score">0</b><span id="need"></span><i><u id="bar"></u></i><button id="callit" hidden>Call it an hour <kbd>E</kbd></button></div>
+      <div id="chain"><b id="cpts"></b><span id="cmult"></span><em id="cnear"></em></div>
+      <div id="toasts" role="status"></div>
+      <div class="dash"><b id="mph">0</b><span>mph</span><i id="park">BRAKE</i></div>
+      <ul id="stuff"></ul>
+      <button id="pausebtn" aria-label="Pause">II</button>
+    </div>
+    <div id="pads" hidden>
+      <div class="side"><button data-pad="left" aria-label="Steer left">◀</button><button data-pad="right" aria-label="Steer right">▶</button></div>
+      <div class="side r"><button data-pad="hand" class="hand">Hand&shy;brake</button><button data-pad="brake">Brake</button><button data-pad="gas" class="gas">Gas</button></div>
+    </div>
+    <main id="screen"></main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
