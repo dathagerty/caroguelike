@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "caroguelike",
+  "compatibility_date": "2026-12-01",
+  // No Worker script: this only serves the built files.
+  "assets": { "directory": "./dist" },
+  // Cloudflare creates the DNS record and certificate for this on first deploy.
+  // The domain has to be a zone in the same account.
+  "routes": [{ "pattern": "caroguelike.dathagerty.com", "custom_domain": true }]
+}
