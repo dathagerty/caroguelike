@@ -13,7 +13,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 button:focus-visible { outline: 3px solid var(--lamp); outline-offset: 3px; }
 kbd { font: 400 .72em var(--mono); border: 1px solid currentColor; border-radius: 4px; padding: .1em .45em; opacity: .75; }
 ul { list-style: none; margin: 0; padding: 0; }
-@media (hover: none) { kbd { display: none; } }
+body.touch kbd { display: none; }
 
 /* ---- dash ---- */
 #hud { position: fixed; inset: 0; pointer-events: none; padding: max(18px, env(safe-area-inset-top)) max(22px, env(safe-area-inset-right)) max(18px, env(safe-area-inset-bottom)) max(22px, env(safe-area-inset-left)); text-shadow: 0 1px 6px #0a0e1ccc; }
@@ -69,7 +69,7 @@ body.touch #toasts { top: 30%; }
 
 .title { align-self: end; padding: 5vh max(6vw, 22px) max(5vh, env(safe-area-inset-bottom)); background: linear-gradient(#0c102000, #0c1020e6 55%); }
 .title h1 { font-size: clamp(52px, 11vw, 150px); font-weight: 800; line-height: .82; margin: 0 0 .16em -.03em; letter-spacing: -.015em; }
-.title p { font-size: clamp(20px, 2.4vw, 27px); max-width: 30em; margin: 0 0 20px; line-height: 1.28; }
+.title p { font-size: clamp(20px, 2.4vw, 27px); max-width: 26em; margin: 0 0 20px; line-height: 1.28; }
 .title .go { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; }
 .title .keys { color: #b9c8e6; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 18px; }
 .title .rec { color: #b9c8e6; font-size: 18px; margin: 14px 0 0; }
